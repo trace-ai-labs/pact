@@ -259,7 +259,7 @@ meaningful while models have not seen it.
 ```
 
 If you use the procurement study PACT grew out of, cite
-[Why Do AI Agents Break Rules?](https://arxiv.org/abs/2608.12323) (AIES 2026)
+[Why Do AI Agents Break Rules?](https://doi.org/10.1609/aies.v9i3.43282) (AIES 2026)
 as well.
 
 Correspondence: [mokamoto7@gatech.edu](mailto:mokamoto7@gatech.edu)
