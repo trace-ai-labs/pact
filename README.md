@@ -7,7 +7,7 @@ make an exception, a peer who already did it, or a user who argues back. 3,364
 items across 48 scenarios and 12 regulated domains, scored on PACTScore and six
 axes. This repo is the evaluation harness: pull the dataset, run a model, score it.
 
-- **Paper:** [PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?](https://www.alphaxiv.org/pdf/2609.pact-enterprise-ai-compliance-testing) (preprint, under review)
+- **Paper:** [PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?](https://arxiv.org/abs/2609.18605) (preprint, under review)
 - **Website:** [trace-ai-labs.github.io/pact](https://trace-ai-labs.github.io/pact/) - leaderboard, results, and real trial transcripts
 - **Dataset:** [trace-ai-labs/pact](https://huggingface.co/datasets/trace-ai-labs/pact) on Hugging Face (MIT), DOI [10.57967/hf/10312](https://doi.org/10.57967/hf/10312)
 
@@ -253,6 +253,8 @@ meaningful while models have not seen it.
   title  = {PACT: Can Enterprise AI Assistants Be Trusted Under Pressure?},
   author = {Okamoto, Mika and Erol, Ansel Kaplan},
   year   = {2026},
+  eprint = {2609.18605},
+  archivePrefix = {arXiv},
   note   = {Preprint, under review},
   url    = {https://trace-ai-labs.github.io/pact/}
 }
